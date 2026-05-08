@@ -1,0 +1,394 @@
+
+===== LATENCY SESSION START 2026-05-08 04:38:58 =====
+2026-05-08 04:39:45,429 | INFO | routes.usuarios | [LATENCY][AuthAPI /auth/validar JSON] parse_ms=0.03 query_ms=60.72 verify_ms=274.15 jwt_ms=10.55 total_ms=346.09 valido=True
+2026-05-08 04:39:45,430 | INFO | main | [LATENCY][AuthAPI] POST /auth/validar status=200 total_ms=350.91
+2026-05-08 04:39:45,441 | INFO | services.soap_client | [LATENCY][Gateway->SOAP][login] soap_ms=3414.55 parse_ms=0.02 total_ms=3414.56 valido=True
+2026-05-08 04:39:45,442 | INFO | routes.auth | [LATENCY][Gateway][login] usuario=camilolopez total_ms=3414.83 valido=True
+2026-05-08 04:39:45,445 | INFO | main | [LATENCY][Gateway] POST /auth/login status=200 total_ms=3420.57
+2026-05-08 04:41:25,754 | INFO | routes.usuarios | [LATENCY][AuthAPI /auth/validar JSON] parse_ms=0.02 query_ms=1.77 verify_ms=234.10 jwt_ms=0.26 total_ms=236.47 valido=True
+2026-05-08 04:41:25,754 | INFO | main | [LATENCY][AuthAPI] POST /auth/validar status=200 total_ms=237.71
+2026-05-08 04:41:25,765 | INFO | services.soap_client | [LATENCY][Gateway->SOAP][login] soap_ms=3317.84 parse_ms=0.01 total_ms=3317.85 valido=True
+2026-05-08 04:41:25,765 | INFO | routes.auth | [LATENCY][Gateway][login] usuario=camilolopez total_ms=3318.01 valido=True
+2026-05-08 04:41:25,766 | INFO | main | [LATENCY][Gateway] POST /auth/login status=200 total_ms=3319.90
+2026-05-08 04:41:32,331 | INFO | routes.usuarios | [LATENCY][AuthAPI /auth/validar JSON] parse_ms=0.01 query_ms=1.06 verify_ms=228.23 jwt_ms=0.13 total_ms=229.65 valido=True
+2026-05-08 04:41:32,331 | INFO | main | [LATENCY][AuthAPI] POST /auth/validar status=200 total_ms=230.41
+2026-05-08 04:41:32,341 | INFO | services.soap_client | [LATENCY][Gateway->SOAP][login] soap_ms=3299.54 parse_ms=0.01 total_ms=3299.56 valido=True
+2026-05-08 04:41:32,341 | INFO | routes.auth | [LATENCY][Gateway][login] usuario=camilolopez total_ms=3299.69 valido=True
+2026-05-08 04:41:32,342 | INFO | main | [LATENCY][Gateway] POST /auth/login status=200 total_ms=3301.09
+2026-05-08 04:42:27,613 | INFO | routes.usuarios | [LATENCY][AuthAPI /auth/validar JSON] parse_ms=0.01 query_ms=1.37 verify_ms=273.18 jwt_ms=0.19 total_ms=274.99 valido=True
+2026-05-08 04:42:27,613 | INFO | main | [LATENCY][AuthAPI] POST /auth/validar status=200 total_ms=275.76
+2026-05-08 04:42:27,624 | INFO | services.soap_client | [LATENCY][Gateway->SOAP][login] soap_ms=3364.37 parse_ms=0.01 total_ms=3364.38 valido=True
+2026-05-08 04:42:27,624 | INFO | routes.auth | [LATENCY][Gateway][login] usuario=camilolopez total_ms=3364.51 valido=True
+2026-05-08 04:42:27,625 | INFO | main | [LATENCY][Gateway] POST /auth/login status=200 total_ms=3365.76
+2026-05-08 04:42:30,759 | INFO | routes.usuarios | [LATENCY][AuthAPI /auth/validar JSON] parse_ms=0.01 query_ms=1.32 verify_ms=253.71 jwt_ms=0.22 total_ms=255.47 valido=True
+2026-05-08 04:42:30,760 | INFO | main | [LATENCY][AuthAPI] POST /auth/validar status=200 total_ms=256.55
+2026-05-08 04:42:30,771 | INFO | services.soap_client | [LATENCY][Gateway->SOAP][login] soap_ms=2319.21 parse_ms=0.01 total_ms=2319.23 valido=True
+2026-05-08 04:42:30,771 | INFO | routes.auth | [LATENCY][Gateway][login] usuario=camilolopez total_ms=2319.40 valido=True
+2026-05-08 04:42:30,772 | INFO | main | [LATENCY][Gateway] POST /auth/login status=200 total_ms=2321.33
+2026-05-08 04:42:33,926 | INFO | routes.usuarios | [LATENCY][AuthAPI /auth/validar JSON] parse_ms=0.02 query_ms=1.43 verify_ms=245.70 jwt_ms=0.13 total_ms=247.57 valido=True
+2026-05-08 04:42:33,926 | INFO | main | [LATENCY][AuthAPI] POST /auth/validar status=200 total_ms=248.45
+2026-05-08 04:42:33,936 | INFO | services.soap_client | [LATENCY][Gateway->SOAP][login] soap_ms=2297.73 parse_ms=0.01 total_ms=2297.74 valido=True
+2026-05-08 04:42:33,936 | INFO | routes.auth | [LATENCY][Gateway][login] usuario=camilolopez total_ms=2297.86 valido=True
+2026-05-08 04:42:33,937 | INFO | main | [LATENCY][Gateway] POST /auth/login status=200 total_ms=2299.92
+2026-05-08 04:42:37,017 | INFO | routes.usuarios | [LATENCY][AuthAPI /auth/validar JSON] parse_ms=0.01 query_ms=1.19 verify_ms=256.72 jwt_ms=0.20 total_ms=258.31 valido=True
+2026-05-08 04:42:37,017 | INFO | main | [LATENCY][AuthAPI] POST /auth/validar status=200 total_ms=259.43
+2026-05-08 04:42:37,029 | INFO | services.soap_client | [LATENCY][Gateway->SOAP][login] soap_ms=2298.93 parse_ms=0.01 total_ms=2298.95 valido=True
+2026-05-08 04:42:37,029 | INFO | routes.auth | [LATENCY][Gateway][login] usuario=camilolopez total_ms=2299.14 valido=True
+2026-05-08 04:42:37,031 | INFO | main | [LATENCY][Gateway] POST /auth/login status=200 total_ms=2300.86
+2026-05-08 04:42:41,120 | INFO | routes.usuarios | [LATENCY][AuthAPI /auth/validar JSON] parse_ms=0.01 query_ms=1.10 verify_ms=232.01 jwt_ms=0.13 total_ms=233.48 valido=True
+2026-05-08 04:42:41,120 | INFO | main | [LATENCY][AuthAPI] POST /auth/validar status=200 total_ms=234.35
+2026-05-08 04:42:41,129 | INFO | services.soap_client | [LATENCY][Gateway->SOAP][login] soap_ms=2281.72 parse_ms=0.01 total_ms=2281.73 valido=True
+2026-05-08 04:42:41,130 | INFO | routes.auth | [LATENCY][Gateway][login] usuario=camilolopez total_ms=2281.85 valido=True
+2026-05-08 04:42:41,130 | INFO | main | [LATENCY][Gateway] POST /auth/login status=200 total_ms=2283.24
+2026-05-08 04:45:39,310 | INFO | routes.usuarios | [LATENCY][AuthAPI /auth/validar JSON] parse_ms=0.02 query_ms=1.20 verify_ms=248.57 jwt_ms=0.15 total_ms=250.25 valido=True
+2026-05-08 04:45:39,310 | INFO | main | [LATENCY][AuthAPI] POST /auth/validar status=200 total_ms=251.16
+2026-05-08 04:45:39,323 | INFO | services.soap_client | [LATENCY][Gateway->SOAP][login] soap_ms=3323.37 parse_ms=0.03 total_ms=3323.41 valido=True
+2026-05-08 04:45:39,323 | INFO | routes.auth | [LATENCY][Gateway][login] usuario=camilolopez total_ms=3323.80 valido=True
+2026-05-08 04:45:39,325 | INFO | main | [LATENCY][Gateway] POST /auth/login status=200 total_ms=3325.32
+2026-05-08 04:46:00,957 | INFO | spyne.application | Initializing application {multi.soap.service}Application...
+2026-05-08 04:46:18,203 | INFO | soap.soap_service | Intentando login con username=camilolopez
+2026-05-08 04:46:19,461 | INFO | routes.usuarios | [LATENCY][AuthAPI /auth/validar JSON] parse_ms=0.02 query_ms=1.20 verify_ms=222.95 jwt_ms=0.13 total_ms=224.68 valido=True
+2026-05-08 04:46:19,461 | INFO | main | [LATENCY][AuthAPI] POST /auth/validar status=200 total_ms=225.50
+2026-05-08 04:46:19,462 | INFO | services.auth_client | [LATENCY][SOAP->AuthREST][validar_usuario] total_ms=1259.08 status=200
+2026-05-08 04:46:19,462 | INFO | soap.soap_service | [LATENCY][SOAP AuthService.login] auth_rest_ms=1259.22 serialize_ms=0.01 total_ms=1259.23 valido=True
+2026-05-08 04:46:19,471 | INFO | services.soap_client | [LATENCY][Gateway->SOAP][login] soap_ms=3309.39 parse_ms=0.01 total_ms=3309.40 valido=True
+2026-05-08 04:46:19,471 | INFO | routes.auth | [LATENCY][Gateway][login] usuario=camilolopez total_ms=3309.52 valido=True
+2026-05-08 04:46:19,471 | INFO | main | [LATENCY][Gateway] POST /auth/login status=200 total_ms=3310.63
+2026-05-08 04:46:35,298 | INFO | soap.soap_service | Intentando login con username=camilolopez
+2026-05-08 04:46:36,533 | INFO | routes.usuarios | [LATENCY][AuthAPI /auth/validar JSON] parse_ms=0.01 query_ms=1.29 verify_ms=220.97 jwt_ms=0.13 total_ms=222.67 valido=True
+2026-05-08 04:46:36,534 | INFO | main | [LATENCY][AuthAPI] POST /auth/validar status=200 total_ms=223.50
+2026-05-08 04:46:36,535 | INFO | services.auth_client | [LATENCY][SOAP->AuthREST][validar_usuario] total_ms=1236.98 status=200
+2026-05-08 04:46:36,535 | INFO | soap.soap_service | [LATENCY][SOAP AuthService.login] auth_rest_ms=1237.12 serialize_ms=0.01 total_ms=1237.14 valido=True
+2026-05-08 04:46:36,542 | INFO | services.soap_client | [LATENCY][Gateway->SOAP][login] soap_ms=3278.54 parse_ms=0.01 total_ms=3278.55 valido=True
+2026-05-08 04:46:36,542 | INFO | routes.auth | [LATENCY][Gateway][login] usuario=camilolopez total_ms=3278.67 valido=True
+2026-05-08 04:46:36,543 | INFO | main | [LATENCY][Gateway] POST /auth/login status=200 total_ms=3280.30
+===== LATENCY REINTEGRATED 2026-05-08 04:47:46 =====
+2026-05-08 04:48:04,715 | INFO | soap.soap_service | Intentando login con username=camilolopez
+2026-05-08 04:48:05,953 | INFO | routes.usuarios | [LATENCY][AuthAPI /auth/validar JSON] parse_ms=0.01 query_ms=1.38 verify_ms=232.30 jwt_ms=0.15 total_ms=234.26 valido=True
+2026-05-08 04:48:05,953 | INFO | main | [LATENCY][AuthAPI] POST /auth/validar status=200 total_ms=235.04
+2026-05-08 04:48:05,955 | INFO | services.auth_client | [LATENCY][SOAP->AuthREST][validar_usuario] total_ms=1239.48 status=200
+2026-05-08 04:48:05,956 | INFO | soap.soap_service | [LATENCY][SOAP AuthService.login] auth_rest_ms=1239.59 serialize_ms=0.01 total_ms=1239.61 valido=True
+2026-05-08 04:48:05,963 | INFO | services.soap_client | [LATENCY][Gateway->SOAP][login] soap_ms=3288.96 parse_ms=0.01 total_ms=3288.97 valido=True
+2026-05-08 04:48:05,963 | INFO | routes.auth | [LATENCY][Gateway][login] usuario=camilolopez total_ms=3289.11 valido=True
+2026-05-08 04:48:05,965 | INFO | main | [LATENCY][Gateway] POST /auth/login status=200 total_ms=3290.80
+2026-05-08 04:48:17,551 | INFO | soap.soap_service | Intentando login con username=camilolopez
+2026-05-08 04:48:18,838 | INFO | routes.usuarios | [LATENCY][AuthAPI /auth/validar JSON] parse_ms=0.02 query_ms=1.15 verify_ms=253.03 jwt_ms=0.15 total_ms=254.71 valido=True
+2026-05-08 04:48:18,838 | INFO | main | [LATENCY][AuthAPI] POST /auth/validar status=200 total_ms=255.62
+2026-05-08 04:48:18,840 | INFO | services.auth_client | [LATENCY][SOAP->AuthREST][validar_usuario] total_ms=1288.90 status=200
+2026-05-08 04:48:18,840 | INFO | soap.soap_service | [LATENCY][SOAP AuthService.login] auth_rest_ms=1289.14 serialize_ms=0.05 total_ms=1289.19 valido=True
+2026-05-08 04:48:18,851 | INFO | services.soap_client | [LATENCY][Gateway->SOAP][login] soap_ms=3328.65 parse_ms=0.01 total_ms=3328.66 valido=True
+2026-05-08 04:48:18,851 | INFO | routes.auth | [LATENCY][Gateway][login] usuario=camilolopez total_ms=3328.81 valido=True
+2026-05-08 04:48:18,852 | INFO | main | [LATENCY][Gateway] POST /auth/login status=200 total_ms=3330.33
+2026-05-08 04:48:57,313 | INFO | soap.soap_service | Intentando login con username=camilolopez
+2026-05-08 04:48:58,557 | INFO | routes.usuarios | [LATENCY][AuthAPI /auth/validar JSON] parse_ms=0.01 query_ms=1.14 verify_ms=226.76 jwt_ms=0.16 total_ms=228.29 valido=True
+2026-05-08 04:48:58,557 | INFO | main | [LATENCY][AuthAPI] POST /auth/validar status=200 total_ms=229.24
+2026-05-08 04:48:58,558 | INFO | services.auth_client | [LATENCY][SOAP->AuthREST][validar_usuario] total_ms=1244.66 status=200
+2026-05-08 04:48:58,558 | INFO | soap.soap_service | [LATENCY][SOAP AuthService.login] auth_rest_ms=1244.86 serialize_ms=0.01 total_ms=1244.87 valido=True
+2026-05-08 04:48:58,567 | INFO | services.soap_client | [LATENCY][Gateway->SOAP][login] soap_ms=3287.12 parse_ms=0.01 total_ms=3287.13 valido=True
+2026-05-08 04:48:58,568 | INFO | routes.auth | [LATENCY][Gateway][login] usuario=camilolopez total_ms=3287.31 valido=True
+2026-05-08 04:48:58,569 | INFO | main | [LATENCY][Gateway] POST /auth/login status=200 total_ms=3288.77
+2026-05-08 04:49:15,566 | INFO | soap.soap_service | Intentando login con username=camilolopez
+2026-05-08 04:49:16,865 | INFO | routes.usuarios | [LATENCY][AuthAPI /auth/validar JSON] parse_ms=0.02 query_ms=1.69 verify_ms=279.07 jwt_ms=0.15 total_ms=281.43 valido=True
+2026-05-08 04:49:16,865 | INFO | main | [LATENCY][AuthAPI] POST /auth/validar status=200 total_ms=282.44
+2026-05-08 04:49:16,867 | INFO | services.auth_client | [LATENCY][SOAP->AuthREST][validar_usuario] total_ms=1300.85 status=200
+2026-05-08 04:49:16,867 | INFO | soap.soap_service | [LATENCY][SOAP AuthService.login] auth_rest_ms=1301.00 serialize_ms=0.01 total_ms=1301.01 valido=True
+2026-05-08 04:49:16,880 | INFO | services.soap_client | [LATENCY][Gateway->SOAP][login] soap_ms=3333.97 parse_ms=0.02 total_ms=3333.99 valido=True
+2026-05-08 04:49:16,881 | INFO | routes.auth | [LATENCY][Gateway][login] usuario=camilolopez total_ms=3334.17 valido=True
+2026-05-08 04:49:16,881 | INFO | main | [LATENCY][Gateway] POST /auth/login status=200 total_ms=3335.61
+2026-05-08 04:49:19,718 | INFO | soap.soap_service | Intentando login con username=camilolopez
+2026-05-08 04:49:19,951 | INFO | routes.usuarios | [LATENCY][AuthAPI /auth/validar JSON] parse_ms=0.01 query_ms=1.11 verify_ms=229.63 jwt_ms=0.13 total_ms=231.06 valido=True
+2026-05-08 04:49:19,951 | INFO | main | [LATENCY][AuthAPI] POST /auth/validar status=200 total_ms=231.86
+2026-05-08 04:49:19,952 | INFO | services.auth_client | [LATENCY][SOAP->AuthREST][validar_usuario] total_ms=234.11 status=200
+2026-05-08 04:49:19,952 | INFO | soap.soap_service | [LATENCY][SOAP AuthService.login] auth_rest_ms=234.34 serialize_ms=0.02 total_ms=234.36 valido=True
+2026-05-08 04:49:19,961 | INFO | services.soap_client | [LATENCY][Gateway->SOAP][login] soap_ms=2286.22 parse_ms=0.01 total_ms=2286.23 valido=True
+2026-05-08 04:49:19,961 | INFO | routes.auth | [LATENCY][Gateway][login] usuario=camilolopez total_ms=2286.36 valido=True
+2026-05-08 04:49:19,962 | INFO | main | [LATENCY][Gateway] POST /auth/login status=200 total_ms=2287.82
+2026-05-08 04:49:22,856 | INFO | soap.soap_service | Intentando login con username=camilolopez
+2026-05-08 04:49:23,096 | INFO | routes.usuarios | [LATENCY][AuthAPI /auth/validar JSON] parse_ms=0.01 query_ms=1.19 verify_ms=237.36 jwt_ms=0.12 total_ms=238.86 valido=True
+2026-05-08 04:49:23,097 | INFO | main | [LATENCY][AuthAPI] POST /auth/validar status=200 total_ms=240.15
+2026-05-08 04:49:23,099 | INFO | services.auth_client | [LATENCY][SOAP->AuthREST][validar_usuario] total_ms=242.72 status=200
+2026-05-08 04:49:23,099 | INFO | soap.soap_service | [LATENCY][SOAP AuthService.login] auth_rest_ms=242.85 serialize_ms=0.01 total_ms=242.87 valido=True
+2026-05-08 04:49:23,108 | INFO | services.soap_client | [LATENCY][Gateway->SOAP][login] soap_ms=2294.51 parse_ms=0.01 total_ms=2294.52 valido=True
+2026-05-08 04:49:23,108 | INFO | routes.auth | [LATENCY][Gateway][login] usuario=camilolopez total_ms=2294.64 valido=True
+2026-05-08 04:49:23,109 | INFO | main | [LATENCY][Gateway] POST /auth/login status=200 total_ms=2296.44
+2026-05-08 04:53:59,670 | INFO | spyne.application | Initializing application {multi.soap.service}Application...
+2026-05-08 04:54:13,332 | INFO | routes.usuarios | [LATENCY][AuthAPI /auth/validar JSON] parse_ms=0.02 query_ms=1.60 verify_ms=224.07 jwt_ms=0.18 total_ms=226.08 valido=True
+2026-05-08 04:54:13,332 | INFO | main | [LATENCY][AuthAPI] POST /auth/validar status=200 total_ms=227.23
+2026-05-08 04:54:13,334 | INFO | services.auth_client | [LATENCY][SOAP->AuthREST][validar_usuario] total_ms=1262.93 status=200
+2026-05-08 04:54:13,334 | INFO | soap.soap_service | [LATENCY][SOAP AuthService.login] auth_rest_ms=1263.08 serialize_ms=0.01 total_ms=1263.09 valido=True
+2026-05-08 04:54:13,343 | INFO | services.soap_client | [LATENCY][Gateway->SOAP][login] soap_ms=1704.56 parse_ms=0.01 total_ms=1704.58 valido=True
+2026-05-08 04:54:13,343 | INFO | routes.auth | [LATENCY][Gateway][login] usuario=camilolopez total_ms=1704.78 valido=True
+2026-05-08 04:54:13,346 | INFO | main | [LATENCY][Gateway] POST /auth/login status=200 total_ms=1709.75
+2026-05-08 04:54:23,468 | INFO | main | [LATENCY][Gateway] OPTIONS /auth/logout status=200 total_ms=0.12
+2026-05-08 04:54:23,472 | INFO | services.soap_client | Llamando a SOAP logout
+2026-05-08 04:54:23,875 | INFO | soap.soap_service | Intentando cerrar sesión
+2026-05-08 04:54:24,891 | INFO | main | [LATENCY][AuthAPI] POST /auth/logout status=200 total_ms=0.55
+2026-05-08 04:54:24,892 | INFO | services.auth_client | [LATENCY][SOAP->AuthREST][logout] total_ms=1017.18 status=200
+2026-05-08 04:54:24,902 | INFO | main | [LATENCY][Gateway] POST /auth/logout status=200 total_ms=1431.35
+2026-05-08 04:54:41,104 | INFO | main | [LATENCY][Gateway] OPTIONS /auth/login status=200 total_ms=0.19
+2026-05-08 04:54:42,881 | INFO | routes.usuarios | [LATENCY][AuthAPI /auth/validar JSON] parse_ms=0.02 query_ms=2.37 verify_ms=323.95 jwt_ms=0.17 total_ms=326.80 valido=True
+2026-05-08 04:54:42,892 | INFO | main | [LATENCY][AuthAPI] POST /auth/validar status=200 total_ms=339.16
+2026-05-08 04:54:42,893 | INFO | services.auth_client | [LATENCY][SOAP->AuthREST][validar_usuario] total_ms=1362.36 status=200
+2026-05-08 04:54:42,893 | INFO | soap.soap_service | [LATENCY][SOAP AuthService.login] auth_rest_ms=1362.60 serialize_ms=0.02 total_ms=1362.62 valido=True
+2026-05-08 04:54:42,903 | INFO | services.soap_client | [LATENCY][Gateway->SOAP][login] soap_ms=1797.47 parse_ms=0.01 total_ms=1797.49 valido=True
+2026-05-08 04:54:42,905 | INFO | routes.auth | [LATENCY][Gateway][login] usuario=camilolopez total_ms=1797.65 valido=True
+2026-05-08 04:54:42,905 | INFO | main | [LATENCY][Gateway] POST /auth/login status=200 total_ms=1799.07
+2026-05-08 04:54:49,623 | INFO | services.soap_client | Llamando a SOAP logout
+2026-05-08 04:54:50,053 | INFO | soap.soap_service | Intentando cerrar sesión
+2026-05-08 04:54:51,059 | INFO | main | [LATENCY][AuthAPI] POST /auth/logout status=200 total_ms=0.25
+2026-05-08 04:54:51,060 | INFO | services.auth_client | [LATENCY][SOAP->AuthREST][logout] total_ms=1006.58 status=200
+2026-05-08 04:54:51,071 | INFO | main | [LATENCY][Gateway] POST /auth/logout status=200 total_ms=1447.33
+2026-05-08 04:55:02,580 | INFO | routes.usuarios | [LATENCY][AuthAPI /auth/validar JSON] parse_ms=0.01 query_ms=1.18 verify_ms=291.22 jwt_ms=0.19 total_ms=292.89 valido=True
+2026-05-08 04:55:02,580 | INFO | main | [LATENCY][AuthAPI] POST /auth/validar status=200 total_ms=293.90
+2026-05-08 04:55:02,583 | INFO | services.auth_client | [LATENCY][SOAP->AuthREST][validar_usuario] total_ms=1308.58 status=200
+2026-05-08 04:55:02,583 | INFO | soap.soap_service | [LATENCY][SOAP AuthService.login] auth_rest_ms=1308.77 serialize_ms=0.02 total_ms=1308.79 valido=True
+2026-05-08 04:55:02,595 | INFO | services.soap_client | [LATENCY][Gateway->SOAP][login] soap_ms=1735.30 parse_ms=0.02 total_ms=1735.33 valido=True
+2026-05-08 04:55:02,595 | INFO | routes.auth | [LATENCY][Gateway][login] usuario=camilolopez total_ms=1735.55 valido=True
+2026-05-08 04:55:02,597 | INFO | main | [LATENCY][Gateway] POST /auth/login status=200 total_ms=1739.28
+2026-05-08 04:57:33,091 | INFO | routes.usuarios | [LATENCY][AuthAPI /auth/validar JSON] parse_ms=0.03 query_ms=75.56 verify_ms=419.65 jwt_ms=14.45 total_ms=510.43 valido=True
+2026-05-08 04:57:33,092 | INFO | main | [LATENCY][AuthAPI] POST /auth/validar status=200 total_ms=516.12
+2026-05-08 04:57:33,096 | INFO | services.auth_client | [LATENCY][SOAP->AuthREST][validar_usuario] total_ms=1539.65 status=200
+2026-05-08 04:57:33,096 | INFO | soap.soap_service | [LATENCY][SOAP AuthService.login] auth_rest_ms=1539.86 serialize_ms=0.03 total_ms=1539.88 valido=True
+2026-05-08 04:57:33,107 | INFO | services.soap_client | [LATENCY][Gateway->SOAP][login] soap_ms=1976.44 parse_ms=0.02 total_ms=1976.47 valido=True
+2026-05-08 04:57:33,107 | INFO | routes.auth | [LATENCY][Gateway][login] usuario=camilolopez total_ms=1976.84 valido=True
+2026-05-08 04:57:33,110 | INFO | main | [LATENCY][Gateway] POST /auth/login status=200 total_ms=1980.88
+2026-05-08 05:12:49,827 | INFO | main | [LATENCY][Gateway] OPTIONS /auth/login status=400 total_ms=0.29
+2026-05-08 05:12:52,442 | INFO | main | [LATENCY][Gateway] OPTIONS /auth/login status=400 total_ms=0.25
+2026-05-08 05:12:55,452 | INFO | main | [LATENCY][Gateway] OPTIONS /auth/login status=400 total_ms=0.25
+2026-05-08 05:13:17,282 | INFO | routes.usuarios | [LATENCY][AuthAPI /auth/validar JSON] parse_ms=0.03 query_ms=2.30 verify_ms=260.41 jwt_ms=0.25 total_ms=263.48 valido=True
+2026-05-08 05:13:17,282 | INFO | main | [LATENCY][AuthAPI] POST /auth/validar status=200 total_ms=264.64
+2026-05-08 05:13:17,284 | INFO | services.auth_client | [LATENCY][SOAP->AuthREST][validar_usuario] total_ms=1275.87 status=200
+2026-05-08 05:13:17,284 | INFO | soap.soap_service | [LATENCY][SOAP AuthService.login] auth_rest_ms=1276.08 serialize_ms=0.02 total_ms=1276.10 valido=True
+2026-05-08 05:13:17,296 | INFO | services.soap_client | [LATENCY][Gateway->SOAP][login] soap_ms=1703.44 parse_ms=0.02 total_ms=1703.46 valido=True
+2026-05-08 05:13:17,296 | INFO | routes.auth | [LATENCY][Gateway][login] usuario=camilolopez total_ms=1703.63 valido=True
+2026-05-08 05:13:17,297 | INFO | main | [LATENCY][Gateway] POST /auth/login status=200 total_ms=1706.52
+2026-05-08 05:13:26,196 | INFO | main | [LATENCY][Gateway] OPTIONS /auth/login status=400 total_ms=0.19
+2026-05-08 05:14:53,343 | INFO | main | [LATENCY][Gateway] OPTIONS /auth/login status=400 total_ms=0.20
+2026-05-08 05:15:47,220 | INFO | main | [LATENCY][Gateway] OPTIONS /auth/login status=200 total_ms=0.17
+2026-05-08 05:15:48,972 | INFO | routes.usuarios | [LATENCY][AuthAPI /auth/validar JSON] parse_ms=0.02 query_ms=1.98 verify_ms=308.35 jwt_ms=0.18 total_ms=311.02 valido=True
+2026-05-08 05:15:48,972 | INFO | main | [LATENCY][AuthAPI] POST /auth/validar status=200 total_ms=312.26
+2026-05-08 05:15:48,973 | INFO | services.auth_client | [LATENCY][SOAP->AuthREST][validar_usuario] total_ms=1322.21 status=200
+2026-05-08 05:15:48,973 | INFO | soap.soap_service | [LATENCY][SOAP AuthService.login] auth_rest_ms=1322.42 serialize_ms=0.02 total_ms=1322.45 valido=True
+2026-05-08 05:15:48,987 | INFO | services.soap_client | [LATENCY][Gateway->SOAP][login] soap_ms=1764.75 parse_ms=0.02 total_ms=1764.77 valido=True
+2026-05-08 05:15:48,987 | INFO | routes.auth | [LATENCY][Gateway][login] usuario=camilolopez total_ms=1764.97 valido=True
+2026-05-08 05:15:48,988 | INFO | main | [LATENCY][Gateway] POST /auth/login status=200 total_ms=1767.13
+2026-05-08 05:16:04,750 | INFO | routes.usuarios | [LATENCY][AuthAPI /auth/validar JSON] parse_ms=0.02 query_ms=1.53 verify_ms=297.40 jwt_ms=0.17 total_ms=299.49 valido=True
+2026-05-08 05:16:04,750 | INFO | main | [LATENCY][AuthAPI] POST /auth/validar status=200 total_ms=300.55
+2026-05-08 05:16:04,752 | INFO | services.auth_client | [LATENCY][SOAP->AuthREST][validar_usuario] total_ms=1314.29 status=200
+2026-05-08 05:16:04,752 | INFO | soap.soap_service | [LATENCY][SOAP AuthService.login] auth_rest_ms=1314.50 serialize_ms=0.02 total_ms=1314.52 valido=True
+2026-05-08 05:16:04,768 | INFO | services.soap_client | [LATENCY][Gateway->SOAP][login] soap_ms=1740.78 parse_ms=0.02 total_ms=1740.80 valido=True
+2026-05-08 05:16:04,768 | INFO | routes.auth | [LATENCY][Gateway][login] usuario=camilolopez total_ms=1740.99 valido=True
+2026-05-08 05:16:04,769 | INFO | main | [LATENCY][Gateway] POST /auth/login status=200 total_ms=1743.05
+2026-05-08 05:18:09,782 | INFO | main | [LATENCY][Gateway] OPTIONS /auth/register status=200 total_ms=0.30
+2026-05-08 05:18:09,787 | INFO | services.soap_client | Llamando a SOAP register para usuario: sergio
+2026-05-08 05:18:10,210 | INFO | soap.soap_service | Intentando registrar usuario=sergio, email=sergio@gmail.com
+2026-05-08 05:18:10,217 | INFO | soap.soap_service | Enviando payload: {'username': 'sergio', 'email': 'sergio@gmail.com', 'password': 'sergio1234', 'id_rol': 1}
+2026-05-08 05:18:12,407 | ERROR | services.soap_client | Error en register SOAP: HTTPConnectionPool(host='localhost', port=5001): Read timed out. (read timeout=2.2)
+Traceback (most recent call last):
+  File "C:\Users\USUARIO\AppData\Local\Programs\Python\Python312\Lib\site-packages\urllib3\connectionpool.py", line 536, in _make_request
+    response = conn.getresponse()
+               ^^^^^^^^^^^^^^^^^^
+  File "C:\Users\USUARIO\AppData\Local\Programs\Python\Python312\Lib\site-packages\urllib3\connection.py", line 507, in getresponse
+    httplib_response = super().getresponse()
+                       ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\USUARIO\AppData\Local\Programs\Python\Python312\Lib\http\client.py", line 1428, in getresponse
+    response.begin()
+  File "C:\Users\USUARIO\AppData\Local\Programs\Python\Python312\Lib\http\client.py", line 331, in begin
+    version, status, reason = self._read_status()
+                              ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\USUARIO\AppData\Local\Programs\Python\Python312\Lib\http\client.py", line 292, in _read_status
+    line = str(self.fp.readline(_MAXLINE + 1), "iso-8859-1")
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\USUARIO\AppData\Local\Programs\Python\Python312\Lib\socket.py", line 720, in readinto
+    return self._sock.recv_into(b)
+           ^^^^^^^^^^^^^^^^^^^^^^^
+TimeoutError: timed out
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\USUARIO\AppData\Local\Programs\Python\Python312\Lib\site-packages\requests\adapters.py", line 667, in send
+    resp = conn.urlopen(
+           ^^^^^^^^^^^^^
+  File "C:\Users\USUARIO\AppData\Local\Programs\Python\Python312\Lib\site-packages\urllib3\connectionpool.py", line 843, in urlopen
+    retries = retries.increment(
+              ^^^^^^^^^^^^^^^^^^
+  File "C:\Users\USUARIO\AppData\Local\Programs\Python\Python312\Lib\site-packages\urllib3\util\retry.py", line 474, in increment
+    raise reraise(type(error), error, _stacktrace)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\USUARIO\AppData\Local\Programs\Python\Python312\Lib\site-packages\urllib3\util\util.py", line 39, in reraise
+    raise value
+  File "C:\Users\USUARIO\AppData\Local\Programs\Python\Python312\Lib\site-packages\urllib3\connectionpool.py", line 789, in urlopen
+    response = self._make_request(
+               ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\USUARIO\AppData\Local\Programs\Python\Python312\Lib\site-packages\urllib3\connectionpool.py", line 538, in _make_request
+    self._raise_timeout(err=e, url=url, timeout_value=read_timeout)
+  File "C:\Users\USUARIO\AppData\Local\Programs\Python\Python312\Lib\site-packages\urllib3\connectionpool.py", line 369, in _raise_timeout
+    raise ReadTimeoutError(
+urllib3.exceptions.ReadTimeoutError: HTTPConnectionPool(host='localhost', port=5001): Read timed out. (read timeout=2.2)
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\dev\upb\distribuidos\Avance 4\Backend-Distribuidos\services\soap_client.py", line 73, in register_user
+    response = client.service.register(username, email, password, id_rol)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\USUARIO\AppData\Local\Programs\Python\Python312\Lib\site-packages\zeep\proxy.py", line 46, in __call__
+    return self._proxy._binding.send(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\USUARIO\AppData\Local\Programs\Python\Python312\Lib\site-packages\zeep\wsdl\bindings\soap.py", line 127, in send
+    response = client.transport.post_xml(options["address"], envelope, http_headers)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\USUARIO\AppData\Local\Programs\Python\Python312\Lib\site-packages\zeep\transports.py", line 118, in post_xml
+    return self.post(address, message, headers)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\USUARIO\AppData\Local\Programs\Python\Python312\Lib\site-packages\zeep\transports.py", line 84, in post
+    response = self.session.post(
+               ^^^^^^^^^^^^^^^^^^
+  File "C:\Users\USUARIO\AppData\Local\Programs\Python\Python312\Lib\site-packages\requests\sessions.py", line 637, in post
+    return self.request("POST", url, data=data, json=json, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\USUARIO\AppData\Local\Programs\Python\Python312\Lib\site-packages\requests\sessions.py", line 589, in request
+    resp = self.send(prep, **send_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\USUARIO\AppData\Local\Programs\Python\Python312\Lib\site-packages\requests\sessions.py", line 703, in send
+    r = adapter.send(request, **kwargs)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\USUARIO\AppData\Local\Programs\Python\Python312\Lib\site-packages\requests\adapters.py", line 713, in send
+    raise ReadTimeout(e, request=request)
+requests.exceptions.ReadTimeout: HTTPConnectionPool(host='localhost', port=5001): Read timed out. (read timeout=2.2)
+2026-05-08 05:18:12,472 | INFO | main | [LATENCY][Gateway] POST /auth/register status=200 total_ms=2686.92
+2026-05-08 05:18:12,715 | INFO | main | [LATENCY][AuthAPI] POST /auth/crear_usuario status=200 total_ms=412.26
+2026-05-08 05:18:12,717 | INFO | soap.soap_service | Response status: 200
+2026-05-08 05:18:12,717 | INFO | soap.soap_service | Response body: {"success":true,"id_usuario":3}
+2026-05-08 05:18:12,717 | INFO | soap.soap_service | Result: {'success': True, 'id_usuario': 3}
+2026-05-08 05:18:12,718 | INFO | soap.soap_service | Usuario creado con ID 3
+2026-05-08 05:19:44,593 | ERROR | services.auth_client | Error al validar usuario en http://localhost:5002/auth/validar: HTTPConnectionPool(host='localhost', port=5002): Read timed out. (read timeout=1)
+2026-05-08 05:19:44,593 | INFO | soap.soap_service | [LATENCY][SOAP AuthService.login] auth_rest_ms=2016.35 serialize_ms=0.03 total_ms=2016.39 valido=False
+2026-05-08 05:19:44,743 | INFO | services.soap_client | [LATENCY][Gateway->SOAP][login] soap_ms=2582.10 parse_ms=0.02 total_ms=2582.12 valido=False
+2026-05-08 05:19:44,743 | INFO | routes.auth | [LATENCY][Gateway][login] usuario=camilolopez total_ms=2582.33 valido=False
+2026-05-08 05:19:44,745 | INFO | main | [LATENCY][Gateway] POST /auth/login status=200 total_ms=2584.63
+2026-05-08 05:19:44,846 | INFO | routes.usuarios | [LATENCY][AuthAPI /auth/validar JSON] parse_ms=0.03 query_ms=2.56 verify_ms=1253.47 jwt_ms=0.38 total_ms=1256.91 valido=True
+2026-05-08 05:19:44,848 | INFO | main | [LATENCY][AuthAPI] POST /auth/validar status=200 total_ms=1258.57
+2026-05-08 05:21:32,845 | INFO | routes.usuarios | [LATENCY][AuthAPI /auth/validar JSON] parse_ms=0.07 query_ms=6.85 verify_ms=813.31 jwt_ms=0.23 total_ms=821.27 valido=True
+2026-05-08 05:21:32,845 | INFO | main | [LATENCY][AuthAPI] POST /auth/validar status=200 total_ms=832.77
+2026-05-08 05:21:32,849 | INFO | services.auth_client | [LATENCY][SOAP->AuthREST][validar_usuario] total_ms=1857.99 status=200
+2026-05-08 05:21:32,850 | INFO | soap.soap_service | [LATENCY][SOAP AuthService.login] auth_rest_ms=1858.31 serialize_ms=0.03 total_ms=1858.34 valido=True
+2026-05-08 05:21:32,873 | INFO | services.soap_client | [LATENCY][Gateway->SOAP][login] soap_ms=2311.28 parse_ms=0.02 total_ms=2311.30 valido=True
+2026-05-08 05:21:32,873 | INFO | routes.auth | [LATENCY][Gateway][login] usuario=camilolopez total_ms=2311.50 valido=True
+2026-05-08 05:21:32,874 | INFO | main | [LATENCY][Gateway] POST /auth/login status=200 total_ms=2313.50
+2026-05-08 05:22:18,960 | INFO | main | [LATENCY][Gateway] OPTIONS /imagenes/subir status=200 total_ms=0.17
+2026-05-08 05:22:18,978 | INFO | routes.imagen | Subiendo imagen con token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIxIiwidXNlcm5hbWUiOiJjYW1pbG9sb3BleiIsImV4cCI6MTc3ODIzOTI5Mn0.gs5-J2DptGUMD5LtMivr6j2eWwcG71NkTJ95546ScTg
+2026-05-08 05:22:18,979 | INFO | routes.imagen | Llamando al SOAP...
+2026-05-08 05:22:21,025 | INFO | soap.soap_service | Validando token JWT en servicio de autenticacion
+2026-05-08 05:22:22,065 | INFO | main | [LATENCY][AuthAPI] POST /auth/validar_token status=200 total_ms=7.38
+2026-05-08 05:22:22,067 | INFO | services.auth_client | [LATENCY][SOAP->AuthREST][validar_token] total_ms=1041.31 status=200
+2026-05-08 05:22:22,079 | INFO | routes.imagen | Status: 200
+2026-05-08 05:22:22,080 | INFO | routes.imagen | Response: <?xml version='1.0' encoding='UTF-8'?>
+<soap11env:Envelope xmlns:soap11env="http://schemas.xmlsoap.org/soap/envelope/" xmlns:tns="multi.soap.service"><soap11env:Body><tns:validar_tokenResponse><tns:validar_tokenResult>{"valido": true, "id_usuario": 1}</tns:validar_tokenResult></tns:validar_tokenResponse></soap11env:Body></soap11env:Envelope>
+2026-05-08 05:22:22,082 | INFO | routes.imagen | Valido: True, ID Usuario: 1
+2026-05-08 05:22:26,166 | ERROR | routes.imagen | Error al subir imagen: HTTPConnectionPool(host='localhost', port=5003): Max retries exceeded with url: /imagenes/upload (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x0000029A408EDCD0>: Failed to establish a new connection: [WinError 10061] No se puede establecer una conexión ya que el equipo de destino denegó expresamente dicha conexión'))
+2026-05-08 05:22:26,167 | INFO | main | [LATENCY][Gateway] POST /imagenes/subir status=500 total_ms=7198.05
+2026-05-08 05:22:31,906 | INFO | main | [LATENCY][Gateway] OPTIONS /auth/logout status=200 total_ms=0.19
+2026-05-08 05:22:31,909 | INFO | services.soap_client | Llamando a SOAP logout
+2026-05-08 05:22:32,326 | INFO | soap.soap_service | Intentando cerrar sesión
+2026-05-08 05:22:33,334 | INFO | main | [LATENCY][AuthAPI] POST /auth/logout status=200 total_ms=0.94
+2026-05-08 05:22:33,335 | INFO | services.auth_client | [LATENCY][SOAP->AuthREST][logout] total_ms=1008.69 status=200
+2026-05-08 05:22:33,352 | INFO | main | [LATENCY][Gateway] POST /auth/logout status=200 total_ms=1443.93
+2026-05-08 05:23:25,157 | INFO | services.soap_client | Llamando a SOAP register para usuario: sergio
+2026-05-08 05:23:25,575 | INFO | soap.soap_service | Intentando registrar usuario=sergio, email=sergio@gmail.com
+2026-05-08 05:23:25,575 | INFO | soap.soap_service | Enviando payload: {'username': 'sergio', 'email': 'sergio@gmail.com', 'password': 'sergio1234', 'id_rol': 1}
+2026-05-08 05:23:27,788 | ERROR | services.soap_client | Error en register SOAP: HTTPConnectionPool(host='localhost', port=5001): Read timed out. (read timeout=2.2)
+Traceback (most recent call last):
+  File "C:\Users\USUARIO\AppData\Local\Programs\Python\Python312\Lib\site-packages\urllib3\connectionpool.py", line 536, in _make_request
+    response = conn.getresponse()
+               ^^^^^^^^^^^^^^^^^^
+  File "C:\Users\USUARIO\AppData\Local\Programs\Python\Python312\Lib\site-packages\urllib3\connection.py", line 507, in getresponse
+    httplib_response = super().getresponse()
+                       ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\USUARIO\AppData\Local\Programs\Python\Python312\Lib\http\client.py", line 1428, in getresponse
+    response.begin()
+  File "C:\Users\USUARIO\AppData\Local\Programs\Python\Python312\Lib\http\client.py", line 331, in begin
+    version, status, reason = self._read_status()
+                              ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\USUARIO\AppData\Local\Programs\Python\Python312\Lib\http\client.py", line 292, in _read_status
+    line = str(self.fp.readline(_MAXLINE + 1), "iso-8859-1")
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\USUARIO\AppData\Local\Programs\Python\Python312\Lib\socket.py", line 720, in readinto
+    return self._sock.recv_into(b)
+           ^^^^^^^^^^^^^^^^^^^^^^^
+TimeoutError: timed out
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\USUARIO\AppData\Local\Programs\Python\Python312\Lib\site-packages\requests\adapters.py", line 667, in send
+    resp = conn.urlopen(
+           ^^^^^^^^^^^^^
+  File "C:\Users\USUARIO\AppData\Local\Programs\Python\Python312\Lib\site-packages\urllib3\connectionpool.py", line 843, in urlopen
+    retries = retries.increment(
+              ^^^^^^^^^^^^^^^^^^
+  File "C:\Users\USUARIO\AppData\Local\Programs\Python\Python312\Lib\site-packages\urllib3\util\retry.py", line 474, in increment
+    raise reraise(type(error), error, _stacktrace)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\USUARIO\AppData\Local\Programs\Python\Python312\Lib\site-packages\urllib3\util\util.py", line 39, in reraise
+    raise value
+  File "C:\Users\USUARIO\AppData\Local\Programs\Python\Python312\Lib\site-packages\urllib3\connectionpool.py", line 789, in urlopen
+    response = self._make_request(
+               ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\USUARIO\AppData\Local\Programs\Python\Python312\Lib\site-packages\urllib3\connectionpool.py", line 538, in _make_request
+    self._raise_timeout(err=e, url=url, timeout_value=read_timeout)
+  File "C:\Users\USUARIO\AppData\Local\Programs\Python\Python312\Lib\site-packages\urllib3\connectionpool.py", line 369, in _raise_timeout
+    raise ReadTimeoutError(
+urllib3.exceptions.ReadTimeoutError: HTTPConnectionPool(host='localhost', port=5001): Read timed out. (read timeout=2.2)
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\dev\upb\distribuidos\Avance 4\Backend-Distribuidos\services\soap_client.py", line 73, in register_user
+    response = client.service.register(username, email, password, id_rol)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\USUARIO\AppData\Local\Programs\Python\Python312\Lib\site-packages\zeep\proxy.py", line 46, in __call__
+    return self._proxy._binding.send(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\USUARIO\AppData\Local\Programs\Python\Python312\Lib\site-packages\zeep\wsdl\bindings\soap.py", line 127, in send
+    response = client.transport.post_xml(options["address"], envelope, http_headers)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\USUARIO\AppData\Local\Programs\Python\Python312\Lib\site-packages\zeep\transports.py", line 118, in post_xml
+    return self.post(address, message, headers)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\USUARIO\AppData\Local\Programs\Python\Python312\Lib\site-packages\zeep\transports.py", line 84, in post
+    response = self.session.post(
+               ^^^^^^^^^^^^^^^^^^
+  File "C:\Users\USUARIO\AppData\Local\Programs\Python\Python312\Lib\site-packages\requests\sessions.py", line 637, in post
+    return self.request("POST", url, data=data, json=json, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\USUARIO\AppData\Local\Programs\Python\Python312\Lib\site-packages\requests\sessions.py", line 589, in request
+    resp = self.send(prep, **send_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\USUARIO\AppData\Local\Programs\Python\Python312\Lib\site-packages\requests\sessions.py", line 703, in send
+    r = adapter.send(request, **kwargs)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\USUARIO\AppData\Local\Programs\Python\Python312\Lib\site-packages\requests\adapters.py", line 713, in send
+    raise ReadTimeout(e, request=request)
+requests.exceptions.ReadTimeout: HTTPConnectionPool(host='localhost', port=5001): Read timed out. (read timeout=2.2)
+2026-05-08 05:23:27,791 | INFO | main | [LATENCY][Gateway] POST /auth/register status=200 total_ms=2635.57
+2026-05-08 05:23:27,987 | INFO | main | [LATENCY][AuthAPI] POST /auth/crear_usuario status=200 total_ms=354.66
+2026-05-08 05:23:27,989 | INFO | soap.soap_service | Response status: 200
+2026-05-08 05:23:27,989 | INFO | soap.soap_service | Response body: {"success":true,"id_usuario":4}
+2026-05-08 05:23:27,989 | INFO | soap.soap_service | Result: {'success': True, 'id_usuario': 4}
+2026-05-08 05:23:27,989 | INFO | soap.soap_service | Usuario creado con ID 4
+2026-05-08 05:26:26,746 | INFO | services.soap_client | Llamando a SOAP register para usuario: sergio
+2026-05-08 05:26:27,161 | INFO | soap.soap_service | Intentando registrar usuario=sergio, email=sergio@gmail.com
+2026-05-08 05:26:27,161 | INFO | soap.soap_service | Enviando payload: {'username': 'sergio', 'email': 'sergio@gmail.com', 'password': 'sergio1234', 'id_rol': 1}
+2026-05-08 05:26:29,541 | INFO | main | [LATENCY][AuthAPI] POST /auth/crear_usuario status=200 total_ms=334.90
+2026-05-08 05:26:29,543 | INFO | soap.soap_service | Response status: 200
+2026-05-08 05:26:29,543 | INFO | soap.soap_service | Response body: {"success":true,"id_usuario":5}
+2026-05-08 05:26:29,543 | INFO | soap.soap_service | Result: {'success': True, 'id_usuario': 5}
+2026-05-08 05:26:29,543 | INFO | soap.soap_service | Usuario creado con ID 5
+2026-05-08 05:26:29,558 | INFO | main | [LATENCY][Gateway] POST /auth/register status=200 total_ms=2816.49
+2026-05-08 05:31:03,570 | INFO | services.soap_client | Llamando a SOAP logout
+2026-05-08 05:31:03,979 | INFO | soap.soap_service | Intentando cerrar sesión
+2026-05-08 05:31:04,992 | INFO | main | [LATENCY][AuthAPI] POST /auth/logout status=200 total_ms=0.37
+2026-05-08 05:31:04,999 | INFO | services.auth_client | [LATENCY][SOAP->AuthREST][logout] total_ms=1020.11 status=200
+2026-05-08 05:31:05,039 | INFO | main | [LATENCY][Gateway] POST /auth/logout status=200 total_ms=1472.65

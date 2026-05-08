@@ -1,0 +1,5 @@
+ejecutar los nodos: entrar en cada carpeta y ejecutar:
+python nodo_imagenes.py 
+
+para ejecutar el server de pyro para conectar los nodos en la raiz ejecutar: 
+python -m Pyro5.nameserver

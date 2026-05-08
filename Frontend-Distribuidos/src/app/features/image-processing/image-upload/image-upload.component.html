@@ -1,0 +1,105 @@
+<div class="image-upload-container">
+  <div class="upload-header">
+    <h2>Sube tus imágenes</h2>
+    <p class="upload-info">
+      Arrastra y suelta tus imágenes aquí o haz clic para seleccionar archivos (JPG, PNG, TIF)
+    </p>
+  </div>
+
+  <div 
+    class="drop-zone" 
+    [class.drag-over]="isDragging" 
+    [class.has-files]="images.length > 0"
+    (dragover)="onDragOver($event)" 
+    (dragleave)="onDragLeave($event)" 
+    (drop)="onDrop($event)">
+    
+    <div class="drop-zone-content">
+      <div class="upload-icon">
+        <svg xmlns="http://www.w3.org/2000/svg" fill="none" 
+             viewBox="0 0 24 24" stroke-width="2" stroke="currentColor">
+          <path stroke-linecap="round" stroke-linejoin="round" 
+                d="M4 16v2a2 2 0 002 2h12a2 2 0 002-2v-2M12 12v8m0 0l-4-4m4 4l4-4M12 12V4m0 0l-4 4m4-4l4 4" />
+        </svg>
+      </div>
+      <h3>Arrastra tus imágenes aquí</h3>
+      <label class="file-input-label">
+        <input type="file" multiple (change)="onFileSelect($event)" class="file-input" />
+        <span class="file-input-button">Seleccionar archivos</span>
+      </label>
+    </div>
+  </div>
+
+  <div class="upload-actions" *ngIf="images.length > 0">
+    <div class="upload-stats">
+      <span class="file-count">{{images.length}} archivo(s) seleccionado(s)</span>
+      <span class="total-size">Total: {{ totalSize | number }} bytes</span>
+    </div>
+    <div class="action-buttons">
+      <button class="btn btn-secondary" (click)="clearAllImages()" [disabled]="isUploading">
+        Limpiar todo
+      </button>
+      <!-- ✅ Cambiado simulateUpload() por uploadAll(idSolicitud) -->
+      <button class="btn btn-primary" (click)="uploadAll()" [disabled]="isUploading">
+        Subir
+      </button>
+    </div>
+  </div>
+
+  <div class="images-preview" *ngIf="images.length > 0">
+    <h3>Previsualización</h3>
+    <div class="images-grid">
+      <div 
+        class="image-card" 
+        *ngFor="let img of images; let i = index"
+        [ngClass]="{'uploading': img.isUploading, 'completed': img.isCompleted, 'error': img.error}">
+        
+        <div class="image-preview">
+          <img *ngIf="img.preview" [src]="img.preview" alt="{{img.file.name}}" />
+          <div class="image-placeholder" *ngIf="!img.preview">Vista previa no disponible</div>
+          <button class="remove-btn" (click)="removeImage(i)" [disabled]="img.isUploading">&times;</button>
+        </div>
+
+        <div class="image-info">
+          <div class="image-name">{{ img.file.name }}</div>
+          <div class="image-details">
+            <span class="file-size">{{ getFileSize(img.file.size) }}</span>
+            <span class="file-type">{{ img.file.type }}</span>
+          </div>
+        </div>
+
+        <div class="progress-section" *ngIf="img.isUploading || img.isCompleted">
+          <div class="progress-bar">
+            <div 
+              class="progress-fill" 
+              [style.width.%]="img.progress" 
+              [style.background]="getProgressColor(img.progress)">
+            </div>
+          </div>
+          <div class="progress-text">{{ img.progress | number:'1.0-0' }}%</div>
+        </div>
+
+        <div class="image-status" *ngIf="img.isCompleted || img.error">
+          <span class="status-icon">
+            <ng-container *ngIf="img.isCompleted && !img.error">&#10003;</ng-container>
+            <ng-container *ngIf="img.error">&#9888;</ng-container>
+          </span>
+          <span class="status-text" *ngIf="img.isCompleted && !img.error">Completado</span>
+          <span class="error-message" *ngIf="img.error">
+            {{ img.error }}
+            <!-- ✅ retryUpload ahora recibe también idSolicitud -->
+            <button class="btn btn-secondary btn-small" (click)="retryUpload(img)">
+              Reintentar
+            </button>
+          </span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="empty-state" *ngIf="images.length === 0">
+    <div class="empty-icon">&#128247;</div>
+    <h3>No hay imágenes</h3>
+    <p>Arrastra y suelta tus archivos o usa el botón de selección para empezar.</p>
+  </div>
+</div>

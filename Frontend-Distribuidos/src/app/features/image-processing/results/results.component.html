@@ -1,0 +1,38 @@
+<!-- src/app/features/image-processing/results/results.component.html -->
+<div class="results-container">
+  <div class="header">
+    <h2>Resultados del Procesamiento</h2>
+    <p *ngIf="processingResults">Solicitud ID: {{ processingResults.id_solicitud }}</p>
+  </div>
+
+  <div *ngIf="isLoading" class="loading">
+    <p>Cargando resultados...</p>
+  </div>
+
+  <div *ngIf="!isLoading && processingResults" class="results-grid">
+    <div class="result-card" *ngFor="let resultado of processingResults.resultados">
+      <div class="image-container">
+        <img [src]="resultado.ruta" [alt]="resultado.imagen" />
+      </div>
+      <div class="result-info">
+        <h3>{{ resultado.imagen }}</h3>
+        <p>Formato: {{ resultado.formato || 'PNG' }}</p>
+        <button 
+          class="btn btn-primary" 
+          (click)="downloadImage(resultado.ruta, resultado.imagen)">
+          Descargar
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <div *ngIf="!isLoading && !processingResults" class="no-results">
+    <p>No se encontraron resultados. Por favor, vuelve a procesar las imágenes.</p>
+    <button class="btn btn-secondary" (click)="goBack()">Volver a Subir Imágenes</button>
+  </div>
+
+  <div *ngIf="processingResults" class="actions">
+    <button class="btn btn-secondary" (click)="goBack()">Subir Nuevas Imágenes</button>
+    <button class="btn btn-primary" (click)="goToDashboard()">Ir al Dashboard</button>
+  </div>
+</div>

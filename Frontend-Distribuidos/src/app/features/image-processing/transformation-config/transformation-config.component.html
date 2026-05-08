@@ -1,0 +1,247 @@
+<div class="config-container" [formGroup]="configForm">
+  <!-- Header -->
+  <div class="header">
+    <h2 class="title">Configuración de Transformaciones</h2>
+    <p class="subtitle">Ajusta las transformaciones para cada imagen antes de procesarlas</p>
+  </div>
+
+  <!-- Global Actions -->
+  <div class="global-actions">
+    <button class="action-btn primary" type="button" (click)="applyToAll()">Aplicar a todas</button>
+    <button class="action-btn secondary" type="button" (click)="resetAllConfigs()">Reiniciar todas</button>
+    <button class="action-btn primary" type="button" [disabled]="!isFormValid()" (click)="startProcessing()">Procesar</button>
+    <button class="action-btn secondary" type="button" (click)="goBack()">Volver</button>
+  </div>
+
+  <!-- Imagenes -->
+  <div formArrayName="images">
+    <div *ngFor="let image of images; let i = index" [formGroupName]="i" class="image-panel">
+      <!-- Panel Header -->
+      <div class="panel-header" (click)="togglePanel(i)">
+        <div class="image-info">
+          <img [src]="image.preview" [alt]="image.name" class="thumbnail">
+          <div class="info-text">
+            <h4>{{ image.name }}</h4>
+            <p>{{ getFileSize(image.size) }}</p>
+          </div>
+        </div>
+        <div class="panel-status">
+          <span class="transformation-count" [class.has-transformations]="hasTransformations(i)">
+            {{ getTransformationCount(i) }} Transformaciones
+          </span>
+          <span class="expand-icon" [class.expanded]="expandedPanels[i]">&#9660;</span>
+        </div>
+      </div>
+
+      <!-- Panel Content -->
+      <div class="panel-content" [class.expanded]="expandedPanels[i]">
+        <div class="validation-errors" *ngIf="getValidationErrors(i).length > 0">
+          <div class="error" *ngFor="let err of getValidationErrors(i)">{{ err }}</div>
+        </div>
+
+        <!-- Transformaciones Básicas -->
+        <div class="transform-group">
+          <h5>Básicas</h5>
+          <label class="checkbox-label">
+            <input type="checkbox" formControlName="grayscale"> Blanco y negro
+          </label>
+        </div>
+
+        <!-- Redimensionar -->
+        <div class="transform-group">
+          <h5>Redimensionar</h5>
+          <label class="checkbox-label">
+            <input type="checkbox" formControlName="resizeEnabled"> Habilitar
+          </label>
+          <div class="transform-options" *ngIf="getImageConfig(i).get('resizeEnabled')?.value">
+            <div class="input-row">
+              <div class="input-group">
+                <label>Ancho (px)</label>
+                <input type="number" formControlName="resizeWidth">
+              </div>
+              <div class="input-group">
+                <label>Alto (px)</label>
+                <input type="number" formControlName="resizeHeight">
+              </div>
+              <div class="input-group">
+                <label>Conservar proporción</label>
+                <input type="checkbox" formControlName="maintainAspectRatio">
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Recortar -->
+        <div class="transform-group">
+          <h5>Recortar</h5>
+          <label class="checkbox-label">
+            <input type="checkbox" formControlName="cropEnabled"> Habilitar
+          </label>
+          <div class="transform-options" *ngIf="getImageConfig(i).get('cropEnabled')?.value">
+            <div class="input-row">
+              <div class="input-group">
+                <label>X</label>
+                <input type="number" formControlName="cropX">
+              </div>
+              <div class="input-group">
+                <label>Y</label>
+                <input type="number" formControlName="cropY">
+              </div>
+              <div class="input-group">
+                <label>Ancho</label>
+                <input type="number" formControlName="cropWidth">
+              </div>
+              <div class="input-group">
+                <label>Alto</label>
+                <input type="number" formControlName="cropHeight">
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Rotar -->
+        <div class="transform-group">
+          <h5>Rotar</h5>
+          <label class="checkbox-label">
+            <input type="checkbox" formControlName="rotateEnabled"> Habilitar
+          </label>
+          <div class="transform-options" *ngIf="getImageConfig(i).get('rotateEnabled')?.value">
+            <div class="radio-group">
+              <label class="radio-label" *ngFor="let opt of rotationOptions">
+                <input type="radio" formControlName="rotateDegrees" [value]="opt.value"> {{ opt.label }}
+              </label>
+            </div>
+          </div>
+        </div>
+
+        <!-- Reflejar -->
+        <div class="transform-group">
+          <h5>Reflejar</h5>
+          <label class="checkbox-label">
+            <input type="checkbox" formControlName="flipEnabled"> Habilitar
+          </label>
+          <div class="transform-options" *ngIf="getImageConfig(i).get('flipEnabled')?.value">
+            <div class="radio-group">
+              <label class="radio-label" *ngFor="let opt of flipOptions">
+                <input type="radio" formControlName="flipDirection" [value]="opt.value"> {{ opt.label }}
+              </label>
+            </div>
+          </div>
+        </div>
+
+        <!-- Desenfocar -->
+        <div class="transform-group">
+          <h5>Desenfocar</h5>
+          <label class="checkbox-label">
+            <input type="checkbox" formControlName="blurEnabled"> Habilitar
+          </label>
+          <div class="transform-options" *ngIf="getImageConfig(i).get('blurEnabled')?.value">
+            <div class="slider-group">
+              <label>Intensidad</label>
+              <input type="range" formControlName="blurIntensity" min="1" max="10">
+              <div class="slider-labels"><span>1</span><span>10</span></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Nitidez -->
+        <div class="transform-group">
+          <h5>Nitidez</h5>
+          <label class="checkbox-label">
+            <input type="checkbox" formControlName="sharpenEnabled"> Habilitar
+          </label>
+          <div class="transform-options" *ngIf="getImageConfig(i).get('sharpenEnabled')?.value">
+            <div class="slider-group">
+              <label>Intensidad</label>
+              <input type="range" formControlName="sharpenIntensity" min="1" max="10">
+              <div class="slider-labels"><span>1</span><span>10</span></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Brillo -->
+        <div class="transform-group">
+          <h5>Brillo</h5>
+          <label class="checkbox-label">
+            <input type="checkbox" formControlName="brightnessEnabled"> Habilitar
+          </label>
+          <div class="transform-options" *ngIf="getImageConfig(i).get('brightnessEnabled')?.value">
+            <div class="slider-group">
+              <label>Valor</label>
+              <input type="range" formControlName="brightnessValue" min="-100" max="100">
+              <div class="slider-labels"><span>-100</span><span>100</span></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Contraste -->
+        <div class="transform-group">
+          <h5>Contraste</h5>
+          <label class="checkbox-label">
+            <input type="checkbox" formControlName="contrastEnabled"> Habilitar
+          </label>
+          <div class="transform-options" *ngIf="getImageConfig(i).get('contrastEnabled')?.value">
+            <div class="slider-group">
+              <label>Valor</label>
+              <input type="range" formControlName="contrastValue" min="-100" max="100">
+              <div class="slider-labels"><span>-100</span><span>100</span></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Marca de agua -->
+        <div class="transform-group">
+          <h5>Marca de Agua</h5>
+          <label class="checkbox-label">
+            <input type="checkbox" formControlName="watermarkEnabled"> Habilitar
+          </label>
+          <div class="transform-options" *ngIf="getImageConfig(i).get('watermarkEnabled')?.value">
+            <div class="input-row">
+              <div class="input-group">
+                <label>Texto</label>
+                <input type="text" formControlName="watermarkText" maxlength="50">
+              </div>
+              <div class="input-group">
+                <label>Posición</label>
+                <select formControlName="watermarkPosition">
+                  <option *ngFor="let pos of positionOptions" [value]="pos.value">{{ pos.label }}</option>
+                </select>
+              </div>
+              <div class="input-group">
+                <label>Opacidad (%)</label>
+                <input type="number" formControlName="watermarkOpacity" min="10" max="100">
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Formato -->
+        <div class="transform-group">
+          <h5>Formato</h5>
+          <label class="checkbox-label">
+            <input type="checkbox" formControlName="formatEnabled"> Habilitar
+          </label>
+          <div class="transform-options" *ngIf="getImageConfig(i).get('formatEnabled')?.value">
+            <div class="input-row">
+              <div class="input-group">
+                <label>Tipo</label>
+                <select formControlName="formatType">
+                  <option *ngFor="let fmt of formatOptions" [value]="fmt.value">{{ fmt.label }}</option>
+                </select>
+              </div>
+              <div class="input-group">
+                <label>Calidad (%)</label>
+                <input type="number" formControlName="formatQuality" min="10" max="100">
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Panel Actions -->
+        <div class="panel-actions">
+          <button type="button" class="action-btn secondary small" (click)="resetConfig(i)">Reiniciar</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
